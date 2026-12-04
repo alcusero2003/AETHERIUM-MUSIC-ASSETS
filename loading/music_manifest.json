@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "aetherium:sakura_eternal",
+  "trackId": "aetherium:senbonzakura_k2z_minecraft_mv",
+  "title": "千本桜をマイクラ新青方式で再現してみた！！【MV再現】",
+  "artistOrChannel": "K2Z / 角角砂糖",
+  "asset": {
+    "repository": "alcusero2003/AETHERIUM-MUSIC-ASSETS",
+    "path": "【Minecraft】千本桜をマイクラ新青方式で再現してみた！！【MV再現】 - K2Z _ 角角砂糖.mp3",
+    "format": "mp3",
+    "sha": "80e0894eb0d7b1595be296c6cad1b67825aabf49",
+    "durationMs": null
+  },
+  "analysis": {
+    "status": "pending",
+    "durationMs": null,
+    "sampleRateHz": null,
+    "bpm": null,
+    "beatGrid": [],
+    "downbeats": [],
+    "sections": [],
+    "notes": "Do not invent timestamps. Populate from analysis of the exact MP3 asset and verify manually."
+  },
+  "playback": {
+    "startOnLoadingScene": true,
+    "loop": false,
+    "respectUserMusicVolume": true,
+    "allowMute": true,
+    "resumePolicy": "restart-scene-on-reconnect"
+  },
+  "sync": {
+    "clock": "audio-playback-position-ms",
+    "fallbackClock": "monotonic-scene-clock",
+    "seekAware": true,
+    "lateEventPolicy": "evaluate-current-state-not-replay-all",
+    "lowPerformanceMode": "reduce-particle-count-preserve-timing"
+  }
+}

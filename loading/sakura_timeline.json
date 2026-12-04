@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "aetherium:sakura_eternal",
+  "trackId": "aetherium:senbonzakura_k2z_minecraft_mv",
+  "timebase": "milliseconds-from-audio-start",
+  "analysisStatus": "pending",
+  "events": [],
+  "eventTypes": {
+    "beat": "Short pulse for lantern/window intensity and subtle gear accents",
+    "downbeat": "Stronger coordinated accent; never a full-screen flash",
+    "section": "Transition between calm, normal and energetic visual profiles",
+    "accent": "Manually verified musical highlight for logo or locomotive emphasis"
+  },
+  "validation": {
+    "timestampsMustBeMonotonic": true,
+    "timestampsMustBeWithinTrackDuration": true,
+    "manualReviewRequired": true,
+    "noSyntheticPlaceholderTimestamps": true
+  }
+}
